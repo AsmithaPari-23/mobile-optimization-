@@ -159,6 +159,7 @@ const Attendance: React.FC = () => {
                   </div>
                 );
               })}
+              </div>
             </div>
             
             <div className="mt-12 pt-10 border-t border-gray-100">
