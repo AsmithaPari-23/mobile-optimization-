@@ -1,6 +1,7 @@
 import React from 'react'; // App Component
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { Toaster, toast } from 'react-hot-toast';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { useAuthStore } from './store/useAuthStore';
 import Sidebar from './components/Sidebar';
 import TopBar from './components/TopBar';
@@ -117,6 +118,7 @@ function App() {
 
   return (
     <BrowserRouter>
+      <SpeedInsights />
       <Toaster
         position="top-right"
         toastOptions={{
